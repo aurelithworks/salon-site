@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Salon Lien</title>
+
+<meta name="description" content="自然体の美しさを引き出すナチュラルヘアサロン Salon Lien。丁寧なカウンセリングと柔らかなデザイン。">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <div class="logo">Salon Lien</div>
+    <nav>
+      <a href="#concept">CONCEPT</a>
+      <a href="#style">STYLE</a>
+      <a href="#menu">MENU</a>
+      <a href="#reserve">RESERVE</a>
+    </nav>
+  </div>
+</header>
+
+<!-- SNS固定 -->
+<div class="sns-fixed">
+  <a href="https://www.instagram.com" target="_blank" class="sns-icon" aria-label="Instagram">
+    <svg viewBox="0 0 24 24">
+      <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5z"/>
+    </svg>
+  </a>
+
+  <a href="https://x.com" target="_blank" class="sns-icon" aria-label="X">
+    <svg viewBox="0 0 24 24">
+      <path d="M18.244 2h3.256l-7.5 8.58L22 22h-6.8l-5.3-6.94L3.9 22H.5l8.1-9.3L2 2h6.9l4.7 6.2z"/>
+    </svg>
+  </a>
+</div>
+
+<section class="hero">
+  <div class="hero-inner fade">
+    <p class="sub">Natural Beauty Salon</p>
+    <h1>あなたらしさを、やさしく整える</h1>
+    <p class="lead">自然体のまま、美しく。</p>
+    <a href="#reserve" class="btn">ご予約はこちら</a>
+  </div>
+</section>
+
+<section id="concept" class="section fade">
+  <div class="container narrow">
+    <h2>CONCEPT</h2>
+    <p>
+      Salon Lienは「自然体の美しさ」を大切にしています。<br>
+      無理に作り込まない、日常に馴染むデザインを提供します。
+    </p>
+  </div>
+</section>
+
+<section id="style" class="section bg fade">
+  <div class="container">
+    <h2>STYLE</h2>
+
+    <div class="grid">
+      <div class="card"><img src="./images/sample.jpg"><p>ナチュラルボブ</p></div>
+      <div class="card"><img src="./images/sample.jpg"><p>ゆるウェーブ</p></div>
+      <div class="card"><img src="./images/sample.jpg"><p>ショートレイヤー</p></div>
+      <div class="card"><img src="./images/sample.jpg"><p>透明感カラー</p></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="menu" class="section fade">
+  <div class="container narrow">
+    <h2>MENU</h2>
+
+    <ul class="menu-list">
+      <li>カット ¥5,500</li>
+      <li>カラー ¥7,000</li>
+      <li>パーマ ¥8,000</li>
+      <li>トリートメント ¥4,000</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ✅ 追加ここだけ -->
+<section id="info" class="section fade">
+  <div class="container narrow">
+    <h2>SHOP INFO</h2>
+
+    <p>
+      Salon Lien<br>
+      〇〇県〇〇市〇〇町1-2-3<br>
+      TEL：000-0000-0000
+    </p>
+
+    <p>
+      営業時間：10:00 - 19:00<br>
+      定休日：毎週月曜日
+    </p>
+  </div>
+</section>
+
+<section id="reserve" class="reserve fade">
+  <div class="container narrow">
+    <h2>RESERVE</h2>
+    <p>ご予約は下記より承っております</p>
+    <a href="#" class="btn">予約する</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Salon Lien</p>
+</footer>
+
+<script>
+const items = document.querySelectorAll(".fade");
+
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add("show");
+    }
+  });
+},{threshold:0.15});
+
+items.forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>
